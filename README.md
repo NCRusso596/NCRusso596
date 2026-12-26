@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi all, I'm NCRusso596 🐛
 
-<!--
-**NCRusso596/NCRusso596** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Diving into JavaScript
 
-Here are some ideas to get you started:
+> Good evening! Refactoring my side projects · Self-taught developer · Swift 🧠 ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- type systems
+- clean code
+- databases
+- ⚡ Loves trail running and running
+- 🌱 Learning Catalan and Thai
+- 💬 Ask me about developer tooling
+- 📍 Based in Cluj-Napoca
+- Conversational Italian
